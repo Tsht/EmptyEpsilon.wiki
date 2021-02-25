@@ -28,9 +28,9 @@ Cependant, seul le cloud AWS a été testé (à ma connaissance) par la communau
 De plus cela doit demander une adaptation des scripts qu'on peut trouver ici : http://noseynick.org/artemis/aws/
 
 1. Utilisation d'un serveur chez soi, et utilisation d'un VPN privé comme Hamachi ou ZeroTier
-## Avantage
+### Avantage
 Simple à mettre en oeuvre
-## Désavantages
+### Désavantages
 La personne hébergeant le serveur doit avoir une bonne connexion.
 Hamachi est limité à 32 participants.
 Les clients doivent installer le client VPN. 
@@ -40,18 +40,18 @@ Utilisé par certaines personnes d'USN
 Il s'agit de lancer le serveur directement sur le cloud.
 On accède ensuite au server via un remote desktop tel que TightVNC.
 Les clients utilisent l'IP du cloud.
-## Avantage
+### Avantage
 Fonctionne bien, un intermédiaire en moins par rapport au proxy ou reverse proxy
 Supporte la charge
-## Désavantage
+### Désavantage
 Coût (testé uniquement sur un serveur c5.large, cela revient à peut-être 50 centimes par session de 4h)
 Interface graphique en VNC, le temps de réponse n'est pas immédiat et dépend de la qualité de connexion du game master 
 3. Instance du serveur sur un serveur privé ou cloud, mais en mode "headless"
 C'est la même chose que le 2 pour le déploiement, mais cela demande beaucoup moins de ressources.
 Cependant, il n'y a aucune interface. Le serveur attend des commandes http.
-## Avantage 
+### Avantage 
 En l'état, aucun.
-## Désavantage
+### Désavantage
 Inutilisable sans une interface écrite en html ;)
 4. Serveur chez soi, proxy sur AWS
 Utilisé par certaines personnes d'USN
@@ -59,21 +59,22 @@ On lance le serveur EmptyEpsilon chez soi, on redirige les ports de son routeur 
 Puis on lance EmptyEpsilon en mode proxy sur le cloud avec une ligne de commande spéciale qui se connecte au serveur.
 Il y a donc un serveur, un proxy et les clients. Le proxy est responsable de la bande passante utilisés
 Les clients utilisent l'IP du cloud.
-## Avantage
+### Avantage
 Utilisable avec un cloud AWS gratuit (t2.micro)
 Le proxy n'a pas besoin d'avoir les scripts de jeu, ni d'être la même version d'executable que le serveur ou les clients.
-## Desavantage
+### Desavantage
 Il faut configurer le port forwarding
 Il y a un intermédiaire, donc une possibilité de plus que quelque chose fonctionne mal
 5. Serveur chez soi, reverse proxy sur AWS
 Testé mais ne fonctionne pas à cause de "mauvais clients" qui déconnectent le reverse proxy.
 On lance le reverse proxy, puis on lance le serveur Empty Epsilon chez soi en specifiant en ligne de commande l'adresse du reverse proxy.
 Les clients utilisent l'IP du cloud.
-## Avantage
+### Avantage
 Utilisable avec un cloud AWS gratuit (t2.micro)
 Le reverse proxy n'a pas besoin d'avoir les scripts de jeu, ni d'être la même version d'executable que le serveur ou les clients.
-## Desavantage
+### Desavantage
 Ne marche pas si on tombe sur un client "défectueux" (il y a clairement un bug dans le code du reverse proxy)
 Il y a un intermédiaire, donc une possibilité de plus que quelque chose fonctionne mal
 
-#En détail, lancer une session de jeu
+## En détail, lancer une session de jeu
+à faire
