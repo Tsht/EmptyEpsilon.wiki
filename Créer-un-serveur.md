@@ -27,7 +27,7 @@ Pour les façons 2, 3, 4 et 5 je parlerai de lancer une session en utilisant un 
 Cependant, seul le cloud AWS a été testé (à ma connaissance) par la communauté EmptyEpsilon (sur USN https://discord.gg/KHBQeEU)  
 De plus cela doit demander une adaptation des scripts qu'on peut trouver ici : http://noseynick.org/artemis/aws/  
 
-1. Utilisation d'un serveur chez soi, et utilisation d'un VPN privé comme Hamachi ou ZeroTier
+1. Utilisation d'un serveur chez soi, et utilisation d'un VPN privé comme Hamachi ou ZeroTier  
 **Avantage**  
 Simple à mettre en oeuvre  
 **Desavantage**  
