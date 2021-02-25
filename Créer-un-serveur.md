@@ -40,9 +40,11 @@ Utilisé par certaines personnes d'USN
 Il s'agit de lancer le serveur directement sur le cloud.
 On accède ensuite au server via un remote desktop tel que TightVNC.
 Les clients utilisent l'IP du cloud.
+
 **Avantage**
 Fonctionne bien, un intermédiaire en moins par rapport au proxy ou reverse proxy
 Supporte la charge
+
 **Desavantage**
 Coût (testé uniquement sur un serveur c5.large, cela revient à peut-être 50 centimes par session de 4h)
 Interface graphique en VNC, le temps de réponse n'est pas immédiat et dépend de la qualité de connexion du game master 
