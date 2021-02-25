@@ -7,7 +7,7 @@ Il existe au moins 5 façons de lancer une partie d'EmptyEpsilon.
 Il faut lancer l'executable (disponible sur de multiples plate formes comme Windows, Linux, Android, etc.) et choisir de créer un serveur.
 Le serveur EmptyEpsilon est le seul poste permettant de faire des tweaks et permettant d'avoir des boutons "GM" utilisables.
 C'est un programme développé en C++ avec une interface graphique qui demande un peu de ressources.  
-C'est lui qui se charge d'envoyer certaines données de jeux aux clients (position des vaisseaux etc.) et qui execute une bonne partie des scripts lua (scripts permettant de définir des scénarios et comportement des vaisseaux, pour plus d'informations voir la documentation sur https://github.com/daid/EmptyEpsilon/wiki)  
+C'est lui qui se charge d'envoyer certaines données de jeux aux clients (position des vaisseaux etc.) et qui execute une bonne partie des scripts lua (scripts permettant de définir des scénarios et comportement des vaisseaux), pour plus d'informations voir la documentation sur https://github.com/daid/EmptyEpsilon/wiki)  
 * Un proxy est une instance d'EmptyEpsilon lancée en mode proxy. Son fonctionnement est de se connecter au serveur Empty Epsilon puis de prendre en charge la réplication des commandes et des données entre le serveur et les clients. Il doit être possible d'avoir plusieurs proxies qui se répartissent la charge réseau.  
 Le proxy nécessite que le port 36555 soit disponible en écoute sur le serveur.  
 Il n'y a aucune interface graphique et il demande peu de ressources.  
@@ -18,8 +18,8 @@ Il faut un serveur EmptyEpsilon en plus.
 * Un client est une instance d'EmptyEpsilon qui se connecte en tant que client. Il est possible d'avoir une interface Game Master simplifiée (pas de tweaks, ni de boutons GM).  
 Il est possible d'avoir des clients avec des fichiers de scripts qui ne sont pas identiques à ceux du serveur dans certains cas précis, mais cela ne sera pas approfondi dans ce guide. Nous supposerons être dans le cas général : les fichiers de scripts sont les mêmes sur le serveur et sur les clients.  
 
-**Les clients et le serveur doivent obligatoirement avoir le même niveau de code.**
-**Sauf édriture particulière des scripts, les clients et le serveur doivent obligatoirement avoir les mêmes scripts.**
+**Les clients et le serveur doivent obligatoirement avoir le même niveau de code.**  
+**Sauf écriture particulière des scripts, les clients et le serveur doivent obligatoirement avoir les mêmes scripts.**
 
 
 # Résumé des cinq façons
