@@ -1,4 +1,4 @@
-# Mise en Place de l'Environnement de Travail pour Travailler sur les Scripts d'EmptyEpsilon avec Visual Studio Code
+# Mise en place de l'environnement de Travail pour travailler sur les qcripts d'EmptyEpsilon avec Visual Studio Code
 
 ## 1. Télécharger Visual Studio Code et Installer l'Extension Lua
 
@@ -53,9 +53,15 @@
 - Puisque les scripts Lua sont interprétés, il n'est pas nécessaire de recompiler le jeu pour tester vos modifications.
 - Veillez à toujours utiliser la dernière version disponible pour assurer la compatibilité avec vos scripts.
 
+Voilà vous êtes prêt.
+
+Voici comment fonctionner ensuite :
+
 # Mettre ses Scripts sur le Serveur GitHub
 
 ## Stage, Commit, Push, et Pull Request : Les Étapes Clés
+
+Pour chaque modification, il faut les stager, les commiter puis les envoyer au serveur (push).
 
 ### Stage
 - **Objectif** : Sélectionner les fichiers que vous souhaitez inclure dans votre prochain commit.
@@ -76,6 +82,8 @@
 - Après avoir commité, cliquez sur les "..." en haut de l'onglet Git et sélectionnez "Push".
 - Si c'est la première fois que vous poussez, Visual Studio Code peut vous demander vos informations d'identification GitHub.
 
+Quand on est prêt à intégrer les scripts dans la prochaine release :
+
 ### Pull Request
 - **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
 - **Explication** : Une Pull Request est une demande envoyée aux mainteneurs du projet pour examiner et potentiellement intégrer vos modifications dans la branche principale.
@@ -85,7 +93,7 @@
 - Cliquez sur "New Pull Request".
 - Sélectionnez votre branche et la branche vers laquelle vous souhaitez fusionner.
 - Entrez un titre et une description pour votre Pull Request, puis cliquez sur "Create Pull Request".
-- Attendez que les mainteneurs du projet examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
+- Attendez que les mainteneurs du projet (en fait moi) examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
 
 
 ***
