@@ -3,7 +3,6 @@
 ## 1. Télécharger Visual Studio Code et Installer l'Extension Lua
 
 ### Étape 1: Télécharger Visual Studio Code
-- ![Placeholder pour la capture d'écran du site web de Visual Studio Code](URL_de_la_capture_d'écran)
 - Accédez au site web de Visual Studio Code. Téléchargez la version appropriée pour votre système d'exploitation (Windows, MacOS, Linux) sur [Visual Studio Code Download Page](https://code.visualstudio.com/Download).
 - Suivez les instructions d'installation.
 
