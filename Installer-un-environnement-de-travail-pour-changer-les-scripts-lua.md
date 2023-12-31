@@ -87,3 +87,53 @@
 - Entrez un titre et une description pour votre Pull Request, puis cliquez sur "Create Pull Request".
 - Attendez que les mainteneurs du projet examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
 
+
+***
+# Guide de Débutant pour Git : Cloner, Créer une Branche, Faire des Push et Pull, et Faire une Pull Request
+
+## Pourquoi Cloner un Repository ?
+
+### Cloner
+- **Objectif** : Créer une copie locale du repository sur votre ordinateur.
+- **Avantages** :
+  - **Accès en Local** : Permet de travailler sur les fichiers du projet sans connexion Internet.
+  - **Indépendance** : Vous pouvez modifier et tester sans affecter le repository original sur GitHub.
+  - **Synchronisation** : Crée un lien entre votre copie locale et le repository distant pour synchroniser les modifications.
+
+## Pourquoi Créer une Branche ?
+
+### Créer une Branche
+- **Objectif** : Gérer les modifications de manière isolée et organisée.
+- **Avantages** :
+  - **Organisation** : Permet de travailler sur différentes fonctionnalités ou corrections séparément de la branche principale.
+  - **Sécurité** : Protège le code "stable" de la branche principale des modifications directes.
+  - **Développement Parallèle** : Facilite le travail simultané sur différents aspects du projet sans interférence.
+
+## Pourquoi Faire des Push et des Pull ?
+
+### Push
+- **Objectif** : Envoyer vos modifications locales au repository distant sur GitHub.
+- **Avantages** :
+  - **Partage** : Permet de partager vos modifications avec d'autres collaborateurs.
+  - **Sauvegarde** : Assure que vos modifications sont sauvegardées sur un serveur distant.
+  - **Mise à Jour** : Met à jour le repository distant avec vos dernières modifications.
+
+### Pull
+- **Objectif** : Mettre à jour votre copie locale avec les modifications présentes dans le repository distant.
+- **Avantages** :
+  - **Synchronisation** : Garantit que vous travaillez sur la version la plus récente du projet.
+  - **Collaboration** : Permet de voir et d'intégrer les contributions des autres.
+  - **Conflits** : Aide à identifier et à résoudre les conflits entre vos modifications et celles d'autres contributeurs.
+
+## Pourquoi Faire une Pull Request ?
+
+### Pull Request
+- **Objectif** : Demander l'intégration de vos modifications dans la branche principale du projet sur GitHub.
+- **Avantages** :
+  - **Révision** : Permet aux autres membres de l'équipe d'examiner, de commenter et d'améliorer les modifications proposées.
+  - **Collaboration** : Facilite les discussions et les suggestions autour des changements.
+  - **Historique Clair** : Fournit un historique détaillé des modifications et des discussions associées.
+
+En adoptant ces pratiques, vous suivez un flux de travail Git qui favorise la collaboration efficace et la gestion précise des projets de développement logiciel.
+
+Fait avec ChatGPT :p
