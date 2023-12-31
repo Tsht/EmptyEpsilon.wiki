@@ -80,6 +80,7 @@
 - **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
 - **Explication** : Une Pull Request est une demande envoyée aux mainteneurs du projet pour examiner et potentiellement intégrer vos modifications dans la branche principale.
 - ![Placeholder pour la capture d'écran de la création d'une Pull Request sur GitHub](URL_de_la_capture_d'écran)
+- A faire quand sa branche est complétée et qu'on veut intégrer les modifications dans la prochaine release.
 - Connectez-vous à GitHub et allez sur la page du repository où votre branche est pushée.
 - Cliquez sur "New Pull Request".
 - Sélectionnez votre branche et la branche vers laquelle vous souhaitez fusionner.
