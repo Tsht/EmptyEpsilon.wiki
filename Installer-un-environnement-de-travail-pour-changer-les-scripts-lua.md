@@ -40,6 +40,7 @@
 - Copiez tous les fichiers nécessaires (comme les fichiers exécutables `.exe`, les bibliothèques `.dll`, `.html`) à la racine de votre dossier de projet EmptyEpsilon cloné. **N'incluez pas les sous-répertoires du ZIP.**
 - Puisque les scripts Lua sont interprétés, il n'est pas nécessaire de recompiler le jeu pour tester vos modifications.
 - Veillez à toujours utiliser la dernière version disponible pour assurer la compatibilité avec vos scripts.
+- EmptyEpsilon ira chercher les scripts dans le sous répertoire scripts
 
 ## 4. Créer une Nouvelle Branche Issue de la Branche `master` (Interface Graphique)
 
