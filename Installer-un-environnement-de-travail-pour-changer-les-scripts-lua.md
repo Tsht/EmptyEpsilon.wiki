@@ -24,12 +24,10 @@
 ## 3. Télécharger la Dernière Release et Préparer l'Environnement de Jeu
 
 ### Étape 1: Télécharger la Dernière Release d'EmptyEpsilon
-- ![Placeholder pour la capture d'écran de la page des releases d'EmptyEpsilon](URL_de_la_capture_d'écran)
 - Rendez-vous sur la page des releases d'EmptyEpsilon sur GitHub : [Dernière Release d'EmptyEpsilon](https://github.com/tsht/EmptyEpsilon/releases/latest).
 - Téléchargez le fichier ZIP de la dernière release.
 
 ### Étape 2: Préparer l'Environnement de Jeu
-- ![Placeholder pour la capture d'écran du dossier du projet avec les fichiers de la release copiés](URL_de_la_capture_d'écran)
 - Décompressez le fichier ZIP téléchargé.
 - Copiez tous les fichiers nécessaires (comme les fichiers exécutables `.exe`, les bibliothèques `.dll`, `.html`) à la racine de votre dossier de projet EmptyEpsilon cloné. **N'incluez pas les sous-répertoires du ZIP.**
 - Puisque les scripts Lua sont interprétés, il n'est pas nécessaire de recompiler le jeu pour tester vos modifications.
