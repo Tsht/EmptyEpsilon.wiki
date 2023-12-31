@@ -1,4 +1,4 @@
-# Mise en place de l'environnement de Travail pour travailler sur les qcripts d'EmptyEpsilon avec Visual Studio Code
+# Mise en place de l'environnement de travail (scripts) avec Visual Studio Code
 
 ## 1. Télécharger Visual Studio Code et Installer l'Extension Lua
 
