@@ -52,3 +52,37 @@
 - Copiez tous les fichiers nécessaires (comme les fichiers exécutables `.exe`, les bibliothèques `.dll`, `.html`) à la racine de votre dossier de projet EmptyEpsilon cloné. **N'incluez pas les sous-répertoires du ZIP.**
 - Puisque les scripts Lua sont interprétés, il n'est pas nécessaire de recompiler le jeu pour tester vos modifications.
 - Veillez à toujours utiliser la dernière version disponible pour assurer la compatibilité avec vos scripts.
+
+# Mettre ses Scripts sur le Serveur GitHub
+
+## Stage, Commit, Push, et Pull Request : Les Étapes Clés
+
+### Stage
+- **Objectif** : Sélectionner les fichiers que vous souhaitez inclure dans votre prochain commit.
+- ![Placeholder pour la capture d'écran de l'interface Git avec des fichiers en attente de stage](URL_de_la_capture_d'écran)
+- Dans Visual Studio Code, ouvrez l'onglet Git.
+- Sélectionnez les fichiers que vous souhaitez "stager". Faites un clic droit et choisissez "Stage Changes" ou utilisez l'icône "+" à côté de chaque fichier.
+
+### Commit
+- **Objectif** : Enregistrer vos modifications dans l'historique de votre branche.
+- ![Placeholder pour la capture d'écran de la zone de saisie de commit](URL_de_la_capture_d'écran)
+- Entrez un message de commit dans la zone de texte en haut de l'onglet Git. Ce message doit décrire les modifications que vous avez apportées.
+- Cliquez sur le bouton "Commit" (icône de coche) pour enregistrer vos modifications dans l'historique.
+
+### Push
+- **Objectif** : Envoyer vos commits locaux sur un serveur distant (GitHub).
+- **Explication** : Le push envoie les commits que vous avez faits localement vers le serveur distant, permettant de partager vos modifications avec d'autres collaborateurs.
+- ![Placeholder pour la capture d'écran du bouton 'Push'](URL_de_la_capture_d'écran)
+- Après avoir commité, cliquez sur les "..." en haut de l'onglet Git et sélectionnez "Push".
+- Si c'est la première fois que vous poussez, Visual Studio Code peut vous demander vos informations d'identification GitHub.
+
+### Pull Request
+- **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
+- **Explication** : Une Pull Request est une demande envoyée aux mainteneurs du projet pour examiner et potentiellement intégrer vos modifications dans la branche principale.
+- ![Placeholder pour la capture d'écran de la création d'une Pull Request sur GitHub](URL_de_la_capture_d'écran)
+- Connectez-vous à GitHub et allez sur la page du repository où votre branche est pushée.
+- Cliquez sur "New Pull Request".
+- Sélectionnez votre branche et la branche vers laquelle vous souhaitez fusionner.
+- Entrez un titre et une description pour votre Pull Request, puis cliquez sur "Create Pull Request".
+- Attendez que les mainteneurs du projet examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
+
