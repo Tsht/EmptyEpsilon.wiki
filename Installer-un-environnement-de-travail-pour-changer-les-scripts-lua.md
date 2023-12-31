@@ -27,19 +27,7 @@
 - Sélectionnez l'emplacement où vous souhaitez cloner le repository sur votre ordinateur.
 - Une fois le clonage terminé, le dossier du projet s'ouvrira dans Visual Studio Code.
 
-## 3. Créer une Nouvelle Branche Issue de la Branche `master` (Interface Graphique)
-
-### Étape 1: Accéder à la Branche Actuelle
-- ![Placeholder pour la capture d'écran montrant la branche actuelle dans l'interface Git](URL_de_la_capture_d'écran)
-- En bas de la fenêtre de Visual Studio Code, cliquez sur le nom de la branche actuelle (normalement `master`).
-
-### Étape 2: Créer une Nouvelle Branche
-- ![Placeholder pour la capture d'écran de la création d'une nouvelle branche](URL_de_la_capture_d'écran)
-- Dans le menu qui apparaît, sélectionnez "Créer une nouvelle branche...".
-- Entrez le nom de la nouvelle branche et validez.
-- Visual Studio Code passera automatiquement à la nouvelle branche créée.
-
-## 5. Télécharger la Dernière Release et Préparer l'Environnement de Jeu
+## 3. Télécharger la Dernière Release et Préparer l'Environnement de Jeu
 
 ### Étape 1: Télécharger la Dernière Release d'EmptyEpsilon
 - ![Placeholder pour la capture d'écran de la page des releases d'EmptyEpsilon](URL_de_la_capture_d'écran)
@@ -52,6 +40,18 @@
 - Copiez tous les fichiers nécessaires (comme les fichiers exécutables `.exe`, les bibliothèques `.dll`, `.html`) à la racine de votre dossier de projet EmptyEpsilon cloné. **N'incluez pas les sous-répertoires du ZIP.**
 - Puisque les scripts Lua sont interprétés, il n'est pas nécessaire de recompiler le jeu pour tester vos modifications.
 - Veillez à toujours utiliser la dernière version disponible pour assurer la compatibilité avec vos scripts.
+
+## 4. Créer une Nouvelle Branche Issue de la Branche `master` (Interface Graphique)
+
+### Étape 1: Accéder à la Branche Actuelle
+- ![Placeholder pour la capture d'écran montrant la branche actuelle dans l'interface Git](URL_de_la_capture_d'écran)
+- En bas de la fenêtre de Visual Studio Code, cliquez sur le nom de la branche actuelle (normalement `master`).
+
+### Étape 2: Créer une Nouvelle Branche
+- ![Placeholder pour la capture d'écran de la création d'une nouvelle branche](URL_de_la_capture_d'écran)
+- Dans le menu qui apparaît, sélectionnez "Créer une nouvelle branche...".
+- Entrez le nom de la nouvelle branche et validez.
+- Visual Studio Code passera automatiquement à la nouvelle branche créée.
 
 Voilà vous êtes prêt.
 
