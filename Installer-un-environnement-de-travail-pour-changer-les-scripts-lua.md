@@ -15,12 +15,7 @@
 
 ## 2. Cloner le Repository `tsht/EmptyEpsilon` depuis Visual Studio Code (Interface Graphique)
 
-### Étape 1: Ouvrir l'Onglet Git
-- ![Placeholder pour la capture d'écran de l'onglet Git dans Visual Studio Code](URL_de_la_capture_d'écran)
-- Dans Visual Studio Code, cliquez sur l'icône de l'onglet Git (le symbole de la fourchette et du couteau) sur la barre latérale gauche.
-
-### Étape 2: Cloner le Repository
-- ![Placeholder pour la capture d'écran du bouton 'Clone Repository'](URL_de_la_capture_d'écran)
+- ![Capture d'écran du bouton 'Clone Repository'](https://code.visualstudio.com/assets/docs/sourcecontrol/github/auth-prompt.png)
 - Cliquez sur le bouton "Clone Repository".
 - Entrez l'URL du repository `https://github.com/tsht/EmptyEpsilon.git` dans la barre de saisie qui apparaît.
 - Sélectionnez l'emplacement où vous souhaitez cloner le repository sur votre ordinateur.
