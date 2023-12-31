@@ -7,7 +7,7 @@
 - Suivez les instructions d'installation.
 
 ### Étape 2: Installer l'Extension Lua
-- [capture d'écran de Visual Studio Code avec l'onglet "Extensions"](https://bobcad.com/components/webhelp/BC_Lua/lib/NewItem27.png)
+- ![capture d'écran de Visual Studio Code avec l'onglet "Extensions"](https://bobcad.com/components/webhelp/BC_Lua/lib/NewItem27.png)
 - Lancez Visual Studio Code.
 - Allez dans l'onglet "Extensions" (icône des blocs sur le côté gauche).
 - Recherchez "Lua" dans la barre de recherche des extensions.
