@@ -43,8 +43,8 @@
 
 
 ### Étape 2: Créer une Nouvelle Branche
-- ![Checkout de master](https://www.okerampa.fr/imgstatic/choix_branche.jgp)
-- Dans le menu qui apparaît, sélectionnez "Créer une nouvelle branche...".
+- Dans le menu qui apparaît, sélectionnez "Créer une branche...".
+- ![Creation de branche](https://www.okerampa.fr/imgstatic/choix_branche2.jpg)
 - Entrez le nom de la nouvelle branche et validez.
 - Visual Studio Code passera automatiquement à la nouvelle branche créée.
 
