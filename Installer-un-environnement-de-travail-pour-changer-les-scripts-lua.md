@@ -90,10 +90,10 @@ Quand on est prêt à intégrer les scripts dans la prochaine release :
 - Sélectionnez (à gauche) la branche vers laquelle vous souhaitez fusionner. **La branche cible (partie gauche) doit être master de tsht/EmptyEpsilon, ce n'est pas la bonne qui est prise par défaut**
 - ![Choix de la branche cible](https://www.okerampa.fr/imgstatic/choix_branche_pr.jpg)
 - Sélectionner votre branche à droite
-- Entrez un titre et une description pour votre Pull Request, puis cliquez sur "Create Pull Request".
-
-- Attendez que les mainteneurs du projet (en fait moi) examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
-
+- Vérifiez que la branche peut être fusionnée ("Able to merge"), que vous avez bien tous vos commits de votre branche (mais ça devrait être le cas), puis Cliquez sur "Create Pull Request".
+- ![Creer la PR](https://www.okerampa.fr/imgstatic/validate_pr.jpg)
+- Entrez un titre et une description pour votre Pull Request.
+- Ensuite il faut valider la fusion de la pull request. Le mieux est d'attendre une revue, mais il est possible de s'auto valider si on a la confiance.
 
 ***
 # Guide de Débutant pour Git : Cloner, Créer une Branche, Faire des Push et Pull, et Faire une Pull Request
