@@ -48,15 +48,14 @@
 - Entrez le nom de la nouvelle branche et validez.
 - Visual Studio Code passera automatiquement à la nouvelle branche créée.
 
-> Voilà vous êtes prêt.
-
-> Voici comment fonctionner ensuite :
+**Voilà vous êtes prêt.**
+**Voici comment fonctionner ensuite :**
 
 # Mettre ses Scripts sur le Serveur GitHub
 
 ## Stage, Commit, Push, et Pull Request : Les Étapes Clés
 
-> Pour chaque modification, il faut les stager, les commiter puis les envoyer au serveur (push). A part la pull request, tout se > fait via Visual Studio Code.
+**Pour chaque modification, il faut les stager, les commiter puis les envoyer au serveur (push). A part la pull request, tout se > fait via Visual Studio Code.**
 
 ### Stage
 - **Objectif** : Sélectionner les fichiers que vous souhaitez inclure dans votre prochain commit.
