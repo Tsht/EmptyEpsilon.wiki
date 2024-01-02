@@ -95,6 +95,8 @@ Quand on est prêt à intégrer les scripts dans la prochaine release :
 - Entrez un titre et une description pour votre Pull Request.
 - Ensuite il faut valider la fusion de la pull request. Le mieux est d'attendre une revue, mais il est possible de s'auto valider si on a la confiance.
 
+## La prochaine release contiendra toutes les pull request validées.
+
 ***
 # Guide de Débutant pour Git : Cloner, Créer une Branche, Faire des Push et Pull, et Faire une Pull Request
 
