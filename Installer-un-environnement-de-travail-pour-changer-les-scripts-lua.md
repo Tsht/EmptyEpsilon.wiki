@@ -48,15 +48,15 @@
 - Entrez le nom de la nouvelle branche et validez.
 - Visual Studio Code passera automatiquement à la nouvelle branche créée.
 
-Voilà vous êtes prêt.
+> Voilà vous êtes prêt.
 
-Voici comment fonctionner ensuite :
+> Voici comment fonctionner ensuite :
 
 # Mettre ses Scripts sur le Serveur GitHub
 
 ## Stage, Commit, Push, et Pull Request : Les Étapes Clés
 
-Pour chaque modification, il faut les stager, les commiter puis les envoyer au serveur (push). A part la pull request, tout se fait via Visual Studio Code.
+> Pour chaque modification, il faut les stager, les commiter puis les envoyer au serveur (push). A part la pull request, tout se > fait via Visual Studio Code.
 
 ### Stage
 - **Objectif** : Sélectionner les fichiers que vous souhaitez inclure dans votre prochain commit.
@@ -78,7 +78,7 @@ Pour chaque modification, il faut les stager, les commiter puis les envoyer au s
 - Si c'est la première fois que vous poussez, Visual Studio Code peut vous demander vos informations d'identification GitHub.
 - ![Push des modifications](https://www.okerampa.fr/imgstatic/push.jpg)
 
-Quand on est prêt à intégrer les scripts dans la prochaine release :
+> Quand on est prêt à intégrer les scripts dans la prochaine release :
 
 ### Pull Request
 - **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
@@ -95,7 +95,7 @@ Quand on est prêt à intégrer les scripts dans la prochaine release :
 - Entrez un titre et une description pour votre Pull Request.
 - Ensuite il faut valider la fusion de la pull request. Le mieux est d'attendre une revue, mais il est possible de s'auto valider si on a la confiance.
 
-## La prochaine release contiendra toutes les pull request validées.
+> **La prochaine release contiendra toutes les pull request validées.**
 
 ***
 # Guide de Débutant pour Git : Cloner, Créer une Branche, Faire des Push et Pull, et Faire une Pull Request
