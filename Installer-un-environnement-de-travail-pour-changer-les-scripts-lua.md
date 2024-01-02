@@ -83,12 +83,15 @@ Quand on est prêt à intégrer les scripts dans la prochaine release :
 ### Pull Request
 - **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
 - **Explication** : Une Pull Request est une demande envoyée aux mainteneurs du projet pour examiner et potentiellement intégrer vos modifications dans la branche principale.
-- ![Placeholder pour la capture d'écran de la création d'une Pull Request sur GitHub](URL_de_la_capture_d'écran)
+- ![Nouvelle pull request](https://www.okerampa.fr/imgstatic/new_pr.jpg)
 - A faire quand sa branche est complétée et qu'on veut intégrer les modifications dans la prochaine release.
 - Connectez-vous à GitHub et allez sur la page du repository où votre branche est pushée.
 - Cliquez sur "New Pull Request".
-- Sélectionnez votre branche et la branche vers laquelle vous souhaitez fusionner.
+- Sélectionnez (à gauche) la branche vers laquelle vous souhaitez fusionner. **La branche cible (partie gauche) doit être master de tsht/EmptyEpsilon, ce n'est pas la bonne qui est prise par défaut**
+- ![Choix de la branche cible](https://www.okerampa.fr/imgstatic/choix_branche_pr.jpg)
+- Sélectionner votre branche à droite
 - Entrez un titre et une description pour votre Pull Request, puis cliquez sur "Create Pull Request".
+
 - Attendez que les mainteneurs du projet (en fait moi) examinent et, si tout est conforme, fusionnent votre Pull Request. Il faut sélectionner la branche master du repository tsht/EmptyEpsilon comme destination pour le pull requestion (attention à ne pas choisir tdelc ou larp)
 
 
