@@ -39,7 +39,7 @@
 
 ### Étape 1: Accéder à la Branche Actuelle
 - En bas de la fenêtre de Visual Studio Code, cliquez sur le nom de la branche actuelle (normalement `master`). Si ce n'est pas `master`, la sélectionner.
-- ![Checkout de master](https://www.okerampa.fr/imgstatic/choix_branche.jgp)
+- ![Checkout de master](https://www.okerampa.fr/imgstatic/choix_branche.jpg)
 
 
 ### Étape 2: Créer une Nouvelle Branche
