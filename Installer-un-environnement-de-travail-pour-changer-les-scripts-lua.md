@@ -60,22 +60,23 @@ Pour chaque modification, il faut les stager, les commiter puis les envoyer au s
 
 ### Stage
 - **Objectif** : Sélectionner les fichiers que vous souhaitez inclure dans votre prochain commit.
-- ![Placeholder pour la capture d'écran de l'interface Git avec des fichiers en attente de stage](URL_de_la_capture_d'écran)
 - Dans Visual Studio Code, ouvrez l'onglet Git.
 - Sélectionnez les fichiers que vous souhaitez "stager". Faites un clic droit et choisissez "Stage Changes" ou utilisez l'icône "+" à côté de chaque fichier.
+- On voit maintenant "Changements indexés" sur les changements pris en compte.
+- ![Ajouter les fichiers](https://www.okerampa.fr/imgstatic/stage.jpg)
 
 ### Commit
 - **Objectif** : Enregistrer vos modifications dans l'historique de votre branche.
-- ![Placeholder pour la capture d'écran de la zone de saisie de commit](URL_de_la_capture_d'écran)
 - Entrez un message de commit dans la zone de texte en haut de l'onglet Git. Ce message doit décrire les modifications que vous avez apportées.
 - Cliquez sur le bouton "Commit" (icône de coche) pour enregistrer vos modifications dans l'historique.
+- ![Valider les modifications (commit)](https://www.okerampa.fr/imgstatic/commit.jpg)
 
 ### Push
 - **Objectif** : Envoyer vos commits locaux sur un serveur distant (GitHub).
 - **Explication** : Le push envoie les commits que vous avez faits localement vers le serveur distant, permettant de partager vos modifications avec d'autres collaborateurs.
-- ![Placeholder pour la capture d'écran du bouton 'Push'](URL_de_la_capture_d'écran)
-- Après avoir commité, cliquez sur les "..." en haut de l'onglet Git et sélectionnez "Push".
+- Après avoir commité, cliquez sur les "Synchroniser les modifications".
 - Si c'est la première fois que vous poussez, Visual Studio Code peut vous demander vos informations d'identification GitHub.
+- ![Push des modifications](https://www.okerampa.fr/imgstatic/push.jpg)
 
 Quand on est prêt à intégrer les scripts dans la prochaine release :
 
