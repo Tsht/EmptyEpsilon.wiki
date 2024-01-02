@@ -88,7 +88,7 @@
 - Cliquez sur "New Pull Request".
 - Sélectionnez (à gauche) la branche vers laquelle vous souhaitez fusionner. **La branche cible (partie gauche) doit être master de tsht/EmptyEpsilon, ce n'est pas la bonne qui est prise par défaut**
 - ![Choix de la branche cible](https://www.okerampa.fr/imgstatic/choix_branche_pr.jpg)
-- Sélectionner votre branche à droite
+- Sélectionner votre branche à droite ![sélection branche à droite](https://www.okerampa.fr/imgstatic/select_br_droite.jpg)
 - Vérifiez que la branche peut être fusionnée ("Able to merge"), que vous avez bien tous vos commits de votre branche (mais ça devrait être le cas), puis Cliquez sur "Create Pull Request".
 - ![Creer la PR](https://www.okerampa.fr/imgstatic/validate_pr.jpg)
 - Entrez un titre et une description pour votre Pull Request.
