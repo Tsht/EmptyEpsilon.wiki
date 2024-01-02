@@ -38,11 +38,12 @@
 ## 4. Créer une Nouvelle Branche Issue de la Branche `master` (Interface Graphique)
 
 ### Étape 1: Accéder à la Branche Actuelle
-- ![Placeholder pour la capture d'écran montrant la branche actuelle dans l'interface Git](URL_de_la_capture_d'écran)
-- En bas de la fenêtre de Visual Studio Code, cliquez sur le nom de la branche actuelle (normalement `master`).
+- En bas de la fenêtre de Visual Studio Code, cliquez sur le nom de la branche actuelle (normalement `master`). Si ce n'est pas `master`, la sélectionner.
+- ![Checkout de master](https://www.okerampa.fr/imgstatic/choix_branche.jgp)
+
 
 ### Étape 2: Créer une Nouvelle Branche
-- ![Placeholder pour la capture d'écran de la création d'une nouvelle branche](URL_de_la_capture_d'écran)
+- ![Checkout de master](https://www.okerampa.fr/imgstatic/choix_branche.jgp)
 - Dans le menu qui apparaît, sélectionnez "Créer une nouvelle branche...".
 - Entrez le nom de la nouvelle branche et validez.
 - Visual Studio Code passera automatiquement à la nouvelle branche créée.
