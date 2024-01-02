@@ -77,7 +77,7 @@
 - Si c'est la première fois que vous poussez, Visual Studio Code peut vous demander vos informations d'identification GitHub.
 - ![Push des modifications](https://www.okerampa.fr/imgstatic/push.jpg)
 
-> Quand on est prêt à intégrer les scripts dans la prochaine release :
+**Quand on est prêt à intégrer les scripts dans la prochaine release :**
 
 ### Pull Request
 - **Objectif** : Demander l'intégration (merge) de vos modifications dans la branche principale du projet sur GitHub.
